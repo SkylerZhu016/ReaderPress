@@ -1,0 +1,81 @@
+/* docs/.vitepress/theme/style.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700;900&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&display=swap');
+
+:root {
+  --vp-c-brand-1: #9a6b34;
+  --vp-c-brand-2: #b07d3a;
+  --vp-c-brand-3: #c49044;
+  --vp-c-brand-soft: rgba(180, 130, 60, 0.14);
+
+  --vp-font-family-base: 'Playfair Display', 'Noto Serif SC', 'Georgia', 'Times New Roman', serif, 'Apple Color Emoji', 'Segoe UI Emoji';
+  --vp-font-family-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+
+  --vp-c-bg: #fdf6e3;
+  --vp-c-bg-alt: #f5eedc;
+  --vp-c-bg-elv: #fdf6e3;
+  --vp-c-bg-soft: #f5eedc;
+
+  --vp-c-text-1: #2c3e50;
+  --vp-c-text-2: #476582;
+  --vp-c-text-3: #90a4ae;
+
+  --vp-c-border: #e2d9c1;
+  --vp-c-divider: #ede4cd;
+  --vp-c-gutter: #ede4cd;
+
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(135deg, #9a6b34 0%, #c49044 50%, #d4a85c 100%);
+
+  --vp-home-hero-image-background-image: radial-gradient(ellipse at center, rgba(196, 144, 68, 0.2) 0%, transparent 70%);
+  --vp-home-hero-image-filter: blur(56px);
+
+  --vp-button-brand-border: transparent;
+  --vp-button-brand-text: #fdf6e3;
+  --vp-button-brand-bg: #9a6b34;
+  --vp-button-brand-hover-border: transparent;
+  --vp-button-brand-hover-text: #fdf6e3;
+  --vp-button-brand-hover-bg: #b07d3a;
+  --vp-button-brand-active-border: transparent;
+  --vp-button-brand-active-text: #fdf6e3;
+  --vp-button-brand-active-bg: #8a5e2c;
+
+  --vp-nav-bg-color: rgba(253, 246, 227, 0.85);
+}
+
+.dark {
+  --vp-c-brand-1: #a8b1ff;
+  --vp-c-brand-2: #8b96e9;
+  --vp-c-brand-3: #5c73e7;
+  --vp-c-brand-soft: rgba(100, 108, 255, 0.16);
+
+  --vp-c-bg: #0b1120;
+  --vp-c-bg-alt: #131a2e;
+  --vp-c-bg-elv: #1a2240;
+  --vp-c-bg-soft: #131a2e;
+
+  --vp-c-text-1: #c9d1d9;
+  --vp-c-text-2: #8b949e;
+  --vp-c-text-3: #6e7681;
+
+  --vp-c-border: #2a3555;
+  --vp-c-divider: #1e2a45;
+  --vp-c-gutter: #000000;
+
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(135deg, #a8b1ff 0%, #8b96e9 50%, #c084fc 100%);
+
+  --vp-home-hero-image-background-image: radial-gradient(ellipse at center, rgba(100, 108, 255, 0.25) 0%, transparent 70%);
+
+  --vp-button-brand-border: transparent;
+  --vp-button-brand-text: #0b1120;
+  --vp-button-brand-bg: #a8b1ff;
+  --vp-button-brand-hover-border: transparent;
+  --vp-button-brand-hover-text: #0b1120;
+  --vp-button-brand-hover-bg: #bcc4ff;
+  --vp-button-brand-active-border: transparent;
+  --vp-button-brand-active-text: #0b1120;
+  --vp-button-brand-active-bg: #8b96e9;
+
+  --vp-nav-bg-color: rgba(11, 17, 32, 0.85);
+}
