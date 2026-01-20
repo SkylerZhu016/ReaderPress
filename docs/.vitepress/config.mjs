@@ -1,4 +1,4 @@
-import { defineConfig } from 'vitepress'
+﻿import { defineConfig } from 'vitepress'
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
@@ -16,7 +16,7 @@ export default defineConfig({
     logo: '/favicon.png',
 
     footer: {
-      message: 'Built with VitePress',
+      message: 'Built with <a href="https://vitepress.dev/" target="_blank">VitePress</a>',
       copyright: '© [Author Name]',
     },
   },
