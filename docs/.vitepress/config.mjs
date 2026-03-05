@@ -34,11 +34,23 @@ export default defineConfig({
   title: 'My Novel',
   titleTemplate: ':title | My Novel',
 
+  sitemap: {
+    hostname: 'https://your-domain.com'
+  },
+
   head: [
     ['link', { rel: 'icon', href: '/favicon.png', type: 'image/png' }],
     ['link', { rel: 'preconnect', href: 'https://fonts.googleapis.com' }],
     ['link', { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' }],
+    ['link', { rel: 'alternate', hreflang: 'zh-CN', href: 'https://your-domain.com/' }],
+    ['link', { rel: 'alternate', hreflang: 'en', href: 'https://your-domain.com/en/' }],
+    ['link', { rel: 'alternate', hreflang: 'x-default', href: 'https://your-domain.com/' }],
     ['meta', { name: 'theme-color', content: '#9a6b34' }],
+    ['meta', { property: 'og:type', content: 'website' }],
+    ['meta', { property: 'og:site_name', content: 'My Novel' }],
+    ['meta', { property: 'og:description', content: 'A VitePress-based novel project template.' }],
+    ['meta', { property: 'og:locale', content: 'zh_CN' }],
+    ['meta', { property: 'og:locale:alternate', content: 'en' }],
   ],
 
   themeConfig: {
@@ -48,28 +60,58 @@ export default defineConfig({
       message: 'Built with <a href="https://vitepress.dev/" target="_blank">VitePress</a>',
       copyright: '© [Author Name]',
     },
-
-    nav: [
-      { text: '首页', link: '/' },
-      { text: '继续阅读', link: '/chapters/chapter-0' },
-    ],
-
-    sidebar: {
-      '/chapters/': [
-        {
-          text: '小说正文',
-          items: scanSidebar('chapters', '')
-        }
-      ],
-    },
-
-    outline: { label: '本页目录' },
-    docFooter: { prev: '上一页', next: '下一页' },
-    darkModeSwitchLabel: '主题',
-    lightModeSwitchTitle: '切换到浅色模式',
-    darkModeSwitchTitle: '切换到深色模式',
-    sidebarMenuLabel: '菜单',
-    returnToTopLabel: '返回顶部',
-    langMenuLabel: '切换语言',
   },
+
+  locales: {
+    root: {
+      label: '中文',
+      lang: 'zh-CN',
+      title: 'My Novel',
+      description: 'VitePress-powered novel project template.',
+      themeConfig: {
+        nav: [
+          { text: '首页', link: '/' },
+          { text: '继续阅读', link: '/chapters/chapter-0' },
+        ],
+        sidebar: {
+          '/chapters/': [
+            {
+              text: '小说正文',
+              items: scanSidebar('chapters', '')
+            }
+          ],
+        },
+        outline: { label: '本页目录' },
+        docFooter: { prev: '上一页', next: '下一页' },
+        darkModeSwitchLabel: '主题',
+        lightModeSwitchTitle: '切换到浅色模式',
+        darkModeSwitchTitle: '切换到深色模式',
+        sidebarMenuLabel: '菜单',
+        returnToTopLabel: '返回顶部',
+        langMenuLabel: '切换语言',
+      }
+    },
+    en: {
+      label: 'English',
+      lang: 'en',
+      title: 'My Novel',
+      description: 'The official site of a VitePress-powered novel project.',
+      themeConfig: {
+        nav: [
+          { text: 'Home', link: '/en/' },
+          { text: 'Continue Reading', link: '/en/chapters/chapter-0' },
+        ],
+        sidebar: {
+          '/en/chapters/': [
+            {
+              text: 'Novel',
+              items: scanSidebar('en/chapters', '/en')
+            }
+          ],
+        },
+        outline: { label: 'On this page' },
+        docFooter: { prev: 'Previous', next: 'Next' },
+      }
+    }
+  }
 })
