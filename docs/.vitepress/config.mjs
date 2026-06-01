@@ -51,6 +51,13 @@ export default defineConfig({
     ['meta', { property: 'og:description', content: 'A VitePress-based novel project template.' }],
     ['meta', { property: 'og:locale', content: 'zh_CN' }],
     ['meta', { property: 'og:locale:alternate', content: 'en' }],
+    ['script', { type: 'application/ld+json' }, JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'WebSite',
+      'name': 'My Novel',
+      'alternateName': 'My Novel',
+      'url': 'https://your-domain.com'
+    })],
   ],
 
   themeConfig: {
@@ -58,7 +65,7 @@ export default defineConfig({
 
     footer: {
       message: 'Built with <a href="https://vitepress.dev/" target="_blank">VitePress</a>',
-      copyright: '© [Author Name]',
+      copyright: '© [Year] [Author Name] — Released under the <a href="https://opensource.org/licenses/MIT" target="_blank">MIT License</a>'
     },
   },
 
@@ -72,6 +79,7 @@ export default defineConfig({
         nav: [
           { text: '首页', link: '/' },
           { text: '继续阅读', link: '/chapters/chapter-0' },
+          { text: '知识库', link: '/api-examples' }
         ],
         sidebar: {
           '/chapters/': [
@@ -80,6 +88,14 @@ export default defineConfig({
               items: scanSidebar('chapters', '')
             }
           ],
+          '/': [
+            {
+              text: '知识库',
+              items: [
+                { text: '角色百科', link: '/api-examples' }
+              ]
+            }
+          ]
         },
         outline: { label: '本页目录' },
         docFooter: { prev: '上一页', next: '下一页' },
@@ -100,6 +116,7 @@ export default defineConfig({
         nav: [
           { text: 'Home', link: '/en/' },
           { text: 'Continue Reading', link: '/en/chapters/chapter-0' },
+          { text: 'Knowledge Base', link: '/en/api-examples' }
         ],
         sidebar: {
           '/en/chapters/': [
@@ -108,6 +125,14 @@ export default defineConfig({
               items: scanSidebar('en/chapters', '/en')
             }
           ],
+          '/en/': [
+            {
+              text: 'Wiki',
+              items: [
+                { text: 'Character Wiki', link: '/en/api-examples' }
+              ]
+            }
+          ]
         },
         outline: { label: 'On this page' },
         docFooter: { prev: 'Previous', next: 'Next' },
